@@ -9,5 +9,8 @@ public class Main {
         
         LinearSearchAnalyzer linearSearch = new LinearSearchAnalyzer();
         linearSearch.analyze();
+        
+        BubbleSortAnalyzer bubbleSort = new BubbleSortAnalyzer();
+        bubbleSort.analyze();
     }
 }
