@@ -12,5 +12,8 @@ public class Main {
         
         BinarySearchAnalyzer binarySearch = new BinarySearchAnalyzer();
         binarySearch.analyze();
+      
+        BubbleSortAnalyzer bubbleSort = new BubbleSortAnalyzer();
+        bubbleSort.analyze();
     }
 }
