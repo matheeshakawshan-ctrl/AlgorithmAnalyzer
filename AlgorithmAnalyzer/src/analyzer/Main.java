@@ -6,5 +6,8 @@ public class Main {
         
         QuickSortAnalyzer quickSort = new QuickSortAnalyzer();
         quickSort.analyze();
+        
+        LinearSearchAnalyzer linearSearch = new LinearSearchAnalyzer();
+        linearSearch.analyze();
     }
 }
