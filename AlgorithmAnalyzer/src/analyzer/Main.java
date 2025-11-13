@@ -1,0 +1,10 @@
+package analyzer;
+
+public class Main {
+    public static void main(String[] args) {
+        System.out.println("=== CIT300 Algorithm Performance Analyzer ===\n");
+        
+        QuickSortAnalyzer quickSort = new QuickSortAnalyzer();
+        quickSort.analyze();
+    }
+}
